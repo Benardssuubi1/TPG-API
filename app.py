@@ -19,9 +19,9 @@ ADMIN_PASSWORD = os.environ.get("PAVILLION_ADMIN_PASSWORD", "")
 FRONTEND_URL = os.environ.get("FRONTEND_URL", "http://localhost:3000").rstrip("/")
 
 SPACE_PRICES = {
-    "Garden Lawn": 750_000,
-    "Pavilion Hall": 1_800_000,
-    "Garden + Pavilion": 2_500_000,
+    "Space One": 750_000,
+    "Space Two": 1_800_000,
+    "Space Two": 2_500_000,
 }
 SPACES = set(SPACE_PRICES)
 
