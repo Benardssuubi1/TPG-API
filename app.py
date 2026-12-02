@@ -176,7 +176,7 @@ class Handler(SimpleHTTPRequestHandler):
             except (ValueError, TypeError):
                 return self.send_json({"error": "Choose a valid future date and guest count."}, 400)
 
-            space = str(data.get("space", "Garden Lawn"))
+            space = str(data.get("space", "Space One"))
             if space not in SPACES:
                 return self.send_json({"error": "Choose a valid venue space."}, 400)
 
